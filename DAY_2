@@ -112,3 +112,33 @@ class Main {
 		System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER IS %d",a%3);
 	}
 }
+
+9.divisible by 3:hi 5:hello  both : hihello:
+
+import java.util.Scanner;
+class Main {
+	public static void main(String args[]) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if((a%3)==0 && (a%5)==0)
+				System.out.println("HiHello");
+		else if(a%5==0)
+			System.out.println("Hello");
+		else if(a%3==0)
+			System.out.println("Hi");
+	}
+}
+                 OR
+
+import java.util.Scanner;
+class Main {
+	public static void main(String args[]) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		
+		if(a%3==0)
+			System.out.print("Hi");
+		if(a%5==0)
+			System.out.print("Hello");
+	}
+}
