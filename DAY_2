@@ -98,3 +98,17 @@ class Main {
 			System.out.println("zero");
 	}
 }
+
+8.check whether divisible by 3 and if not divisible print the remainder :
+
+import java.util.Scanner;
+class Main {
+	public static void main(String args[]) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if(a%3==0)
+		System.out.println("DIVISIBLE BY 3");
+		else
+		System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER IS %d",a%3);
+	}
+}
