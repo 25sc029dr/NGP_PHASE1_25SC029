@@ -27,3 +27,25 @@ class Main{
         System.out.println(a%10);//2.25
     }
 }
+
+public class Main {
+    public static void main(String[] args) {
+
+        float a = 12.3456789f;
+        double b = 12.3456789;
+
+        System.out.println("Float: " + a);
+        System.out.println("Double: " + b);
+    }
+}
+
+4.getting char as input
+
+import java.util.Scanner;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        char c=sc.next().charAt(0);  -> naveen
+        System.out.println(c);   ==> n
+    }
+}
