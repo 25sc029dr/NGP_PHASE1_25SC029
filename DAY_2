@@ -17,4 +17,13 @@ class Main{
     }
 }
 
-3.
+3.printing unit digit of a float number
+
+import java.util.Scanner;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        float a=sc.nextFloat();  //12.25 
+        System.out.println(a%10);//2.25
+    }
+}
