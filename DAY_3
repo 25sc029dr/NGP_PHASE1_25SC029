@@ -121,3 +121,19 @@ class Main {
 
 	}
 }
+
+7.MULTIPLICATION TABLE USING * OPERATOR :
+
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a=sc.nextInt();
+		int f=sc.nextInt();
+		int m=0;
+		for(int i=1; i<=a; i++) {
+			m=m+f;
+			System.out.println(i+"*"+f+"="+m);
+		}
+	}
+}
