@@ -170,3 +170,21 @@ class Main {
 		System.out.print(c);
 	}
 }
+
+10.REVERSING A DIGIT :
+
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int given_number=sc.nextInt();
+		int reminder;
+		int answer=0;
+		while(given_number!=0) {
+			reminder=given_number%10;
+			answer=answer*10+reminder;
+			given_number=given_number/10;
+		}
+		System.out.print(answer);
+	}
+}
