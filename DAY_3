@@ -188,3 +188,25 @@ class Main {
 		System.out.print(answer);
 	}
 }
+
+11.TO SEARCH THE FREQUENCY OF A GIVEN NUMBER :
+
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a=sc.nextInt();
+		int search=sc.nextInt();
+		int remainder=0;
+		int count=0;
+		while(a!=0) {
+			remainder=a%10;
+			if(remainder==search) {
+				count+=1;
+			}
+			a=a/10;
+
+		}
+		System.out.print(count);
+	}
+}
