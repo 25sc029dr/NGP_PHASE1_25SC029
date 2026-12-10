@@ -1,0 +1,19 @@
+1.COUNT THE PRIME DIGITS(2,3,5,7):
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int count=0;
+	    while(a!=0){
+	        int rem=a%10;
+	        if(rem==2 || rem==5 ||rem==3 ||rem==7){
+	            count+=1;
+	        }
+	        a=a/10;
+	    }
+	    System.out.println(count);	
+	}
+}
