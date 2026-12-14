@@ -132,3 +132,41 @@ class Main{
         System.out.print("not palindrome");
     }
 }
+
+LARGEST WORD OF A STRING :
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String r="";
+        int a[]=new int[256];
+        String words[]=s.trim().split(" ");
+        String l="";
+        for(String word:words){
+            if(word.length()>l.length()){
+                l=word;
+            }
+        }
+        System.out.print(l);
+        }
+}
+
+STRING BUILDER CONCEPTS :
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String s1=sc.nextLine();
+        StringBuilder b=new StringBuilder(s); 
+        b.append(s1);
+        System.out.println(b);
+        b.delete(2,4);                                    // delete an part of string
+        System.out.println(b);
+        b.deleteCharAt(4);
+        System.out.println(b);                            //delete a specific char
+        }
+}
