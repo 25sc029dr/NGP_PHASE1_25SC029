@@ -1,0 +1,13 @@
+STRING LENGTH WITHOUT MIMBUILTMETHODS:
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int ct=0;
+        for(char c:s.toCharArray())
+        ct++;
+        System.out.println(ct);
+    }
+}
