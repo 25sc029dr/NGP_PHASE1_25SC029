@@ -11,3 +11,124 @@ class Main{
         System.out.println(ct);
     }
 }
+
+NO OF WORDS IN A STRING :
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int ct=0;
+        for(int i=0;i<s.length();i++){
+            if(s.charAt(i)==' ')
+            ct++;}
+            
+        System.out.println(ct+1);
+        
+    }
+}
+
+NO OF VOWELS IN A STRING :
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int ct=0;
+        for(char c:s.toCharArray()){
+            if(c=='A'| c =='E'|c=='I'|c=='O'|c=='U'|c=='a'|c=='e'|c=='i'|c=='o'|c=='u'
+            )
+            ct++;
+        } 
+        System.out.println(ct);
+    }
+}
+
+CONVERT UPPER INTO LOWER AND LOWER INTO UPPER :
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int ct=0;
+        for(char c:s.toCharArray()){
+            if(c>=65 && c<=90){
+            c=(char)(c+32);
+            System.out.print(c);}
+            else if(c>=97 && c<=122){
+            c=(char)(c-32);
+            System.out.print(c);}
+            else{
+            System.out.print(c);
+            }
+        }  
+    }
+}
+
+REVERSE A STRING :
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String r=" ";
+        for(char c:s.toCharArray()){
+           r=c+r;
+        }
+        System.out.println(r);
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String r=" ";
+        int a[]=new int[256];
+        for(char c:s.toCharArray()){
+           a[c]++;
+        }
+        for(int i=0;i<256;i++){
+        if(a[i]==1)                     // unique elements
+        System.out.print((char)i);
+        }
+        System.out.println();
+        for(int i=0;i<256;i++){
+        if(a[i]>1)                      // duplicate elements
+        System.out.print((char)i);
+        }
+        System.out.println();
+        for(int i=0;i<256;i++){
+        if(a[i]>0)                          //frequency of a element in a string
+        System.out.print((char)(i)+":"+a[i]+" ");
+        }
+        System.out.println();
+        
+    }
+}
+
+PALINDROME OR NOT :
+
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String r="";
+        int a[]=new int[256];
+        for(char c:s.toCharArray()){
+           r=c+r;
+        }
+        System.out.println(r);
+        if(s.equals(r)){
+            System.out.print("palindrome");
+        }
+        else
+        System.out.print("not palindrome");
+    }
+}
