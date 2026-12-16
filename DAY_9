@@ -22,3 +22,54 @@ class Main{
     System.out.print("true");
     }
 }                                                                                                                                                                                                                                                                                                                                                                                                                                       
+
+DEAFULT CONSTRUCTOR :
+
+import java.util.*;
+class Main{
+    
+        Main(){
+            System.out.print("DEFAULT CONSTRUCTOR ");
+        }
+    public static void main (String[] args) {
+        Main obj= new Main();
+    }
+}
+
+import java.util.*;
+class Main{
+    int roll;
+    String a;
+    
+        Main(){
+            System.out.print(roll+" "+a);
+        }
+    public static void main (String[] args) {
+        Main obj= new Main();                        // 0 null
+    }
+}
+
+SIMPLE INTEREST 
+
+import java.util.*;
+class Main{
+    int r;
+    int a;
+    int area;
+    int pr;
+    
+        Main(int r,int a,int t){
+            area=r*a*t;
+            pr=area/100;
+            System.out.println(pr);
+        }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        int a=sc.nextInt();
+        int t=sc.nextInt();
+        
+        Main obj= new Main(r,a,t);
+        
+    }
+}
