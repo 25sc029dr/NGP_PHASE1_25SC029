@@ -73,3 +73,23 @@ class Main{
         
     }
 }
+
+SQUARE AND CUBE:
+
+import java.util.*;
+class Main{
+    int r;
+    Main(int )
+    void display(int r){
+        int s=r*r;
+        int c=r*r*r;
+        System.out.println("CUBE : "+c);
+    System.out.print("SQUARE : "+s);
+    }
+        public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        Main obj=new Main();
+        obj.display(r);    
+    }
+}
