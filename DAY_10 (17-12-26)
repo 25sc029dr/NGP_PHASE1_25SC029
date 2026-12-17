@@ -1,5 +1,7 @@
 BASIC PROG ON INHERITANCE :
 
+SIMPLE INHERITANCE :
+
 class Grandfather{
     void gen1(){
         System.out.println("im the grandfather");
@@ -15,6 +17,32 @@ class Main{
         Father f=new Father();
         f.gen2();
         f.gen1();
+    }
+}
+
+MULTILEVEL INHERITANCE :
+
+class Grandfather{
+    void gen1(){
+        System.out.println("im the grandfather");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+    System.out.println("im the father");   
+    }
+}
+class Son extends Father{
+    void gen3(){
+    System.out.println("Naan dhaan daa leo dass");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Son s=new Son();
+        s.gen2();
+        s.gen1();
+        s.gen3();
     }
 }
 
