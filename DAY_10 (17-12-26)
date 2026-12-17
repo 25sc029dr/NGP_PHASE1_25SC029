@@ -76,3 +76,88 @@ class Main{
         d.gen32();
     }
 }
+
+HYBRID INHERITANCE :
+
+class Grandfather{
+    void gen1(){
+        System.out.println("ngoppanukku appan");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+    System.out.println("ngoppane naan dhaan");
+        
+    }
+}
+class Mother extends Father{
+    void gen21(){
+    System.out.println("Santoor Mummy");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Naan dhaan daa leo dass");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Son s=new Son();
+        s.gen2();
+        s.gen1();
+        s.gen3();
+        Mother m=new Mother();
+        m.gen21();
+        m.gen2();
+        m.gen1();
+        Father f=new Father();
+        f.gen2();
+        f.gen1();
+        Grandfather g= new Grandfather();
+        g.gen1();
+    }
+}
+
+BANK DETAILS WITH PRIVATE VAR (GETTER AND SETTER ):
+
+class BankAccount{
+    private String ac;
+    private double bal;
+    BankAccount(String name,double balance){
+        this.ac=name;
+        if(balance>=0)
+        this.bal=balance;
+    }
+    public String getAccountHolder(){
+        return ac;
+    }
+    public double getBalance(){
+        return bal;
+    }
+    public void deposit(double amount){
+        if(amount>0){
+            bal+=amount;
+            System.out.println("Amount deposited!");
+        }
+        else{
+            System.out.println("Invalid deposit amount!");
+        }
+    }
+    public void wi(double amount){
+        if(amount<=bal){
+            bal-=amount;
+            System.out.println("withdraw successful");
+        }
+        else
+        System.out.println("insufficient balance");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        BankAccount a=new BankAccount("Naveen",5000);
+        a.deposit(2000);
+        System.out.print("Balance after deposit : "+ a.getBalance());
+        a.wi(6000);
+        System.out.print("Balance venumaa: "+a.getBalance());
+    }
+}
