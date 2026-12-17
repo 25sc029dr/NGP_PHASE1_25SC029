@@ -46,3 +46,33 @@ class Main{
     }
 }
 
+HIERARCHICAL INHERITANCE :
+
+
+class Father{
+    void gen2(){
+    System.out.println("I'm the father");
+        
+    }
+}
+class Son extends Father{
+    void gen31(){
+    System.out.println("Naan dhaan daa leo dass");
+        
+    }
+}
+class Daughter extends Father{
+    void gen32(){
+        System.out.println("I'm a barbie gurll");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Son s=new Son();
+        s.gen2();
+        s.gen31();
+        Daughter d=new Daughter();
+        d.gen2();
+        d.gen32();
+    }
+}
