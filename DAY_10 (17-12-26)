@@ -161,3 +161,35 @@ class Main{
         System.out.print("Balance venumaa: "+a.getBalance());
     }
 }
+
+SUPER KEYWORDS:
+
+==> eppovume constructor dhaan 1st ahh execute aagum apro dhaan methods laam 
+
+class A{
+    A(){
+        System.out.println("A CONSTRUCTOR ");
+    }
+    int a=10;
+    void display(){
+        System.out.println("super class");
+        
+    }
+}
+class B extends A{
+    B(){
+        System.out.print("b constructor");
+    }
+    int a=15;
+    void display(){
+        super.display();
+        System.out.println("sub class");
+        System.out.println(super.a);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B b=new B();
+        
+    }
+}
