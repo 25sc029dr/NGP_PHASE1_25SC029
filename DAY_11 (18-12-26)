@@ -237,3 +237,58 @@ class Main {
 	}
 
 }
+
+
+INTERFACE 
+
+interface cam{
+    void photo();
+}
+interface music{
+    void song();
+}
+class vivo implements cam,music{
+    public void photo(){
+        System.out.println("Clarity is Good");
+    }
+    public void song(){
+        System.out.println("Sound is Clear");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        vivo ob = new vivo();
+        ob.photo();
+        ob.song();
+    }
+}
+import java.util.*;
+interface Payment{
+    abstract void pay(double amount );
+}
+class Googlepay implements Payment{
+    public void pay(double amount){
+        System.out.print("Payment using gpay! "+amount);
+    }
+}
+class Creditcard implements Payment{
+    public void pay(double amount){
+        System.out.print("Payment using credit card! "+amount);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        double amount=sc.nextDouble();
+        if(n==1){
+            Googlepay g=new Googlepay();
+            g.pay(amount);
+            
+        }
+        else{
+            Creditcard c=new Creditcard();
+            c.pay(amount);
+        }
+    }
+}
