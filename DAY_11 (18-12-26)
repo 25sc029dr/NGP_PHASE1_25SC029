@@ -147,3 +147,93 @@ class Student {
 		d.display(total);
 	}
 }
+
+METHOD OVERRIDING:
+
+class Payment{
+  void pay(){
+        System.out.println("using payment ");
+    }
+}
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("payment using Gpay");
+    }
+}
+class Creditcard extends Payment{
+    void pay(){
+        System.out.println("payment using credit card");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Payment p=new Gpay();
+        p.pay();
+        Payment g=new Creditcard();
+        g.pay();
+        Payment c=new Payment();
+        c.pay();
+    }
+}
+
+SHAPES AREA CALCULATOR :
+
+import java.util.*;
+class Shape {
+	void calculateArea() {}
+}
+class Circle extends Shape {
+	double ra;
+	Circle(double r) {
+		this.ra=r;
+	}
+	void calculateArea() {
+		System.out.println("Area of a circle: "+(3.14*ra*ra));
+	}
+}
+class Rectangle extends Shape {
+	double le;
+	double br;
+	Rectangle(double l,double b) {
+		this.le=l;
+		this.br=b;
+	}
+	void calculateArea() {
+		System.out.println("Area of a Rectangle: "+(le*br));
+	}
+}
+class Triangle extends Shape {
+	double base;
+	double hei;
+	Triangle(double bs,double h) {
+		this.base=bs;
+		this.hei=h;
+	}
+
+	void calculateArea() {
+		System.out.println("Area of a Rectangle: "+(0.5*base*hei));
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.print("ENTER RADIUS : ");
+		double r=sc.nextDouble();
+		System.out.print("ENTER length : ");
+		double l=sc.nextDouble();
+		System.out.print("ENTER breadth : ");
+		double b=sc.nextDouble();
+		System.out.print("ENTER base : ");
+		double bs=sc.nextDouble();
+		System.out.print("ENTER height : ");
+		double h=sc.nextDouble();
+		Shape s=new Circle(r);
+		Shape m=new Rectangle(l,b);
+		Shape t=new Triangle(b,h);
+		s.calculateArea();
+		m.calculateArea();
+		t.calculateArea();
+
+	}
+
+}
