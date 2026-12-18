@@ -18,3 +18,45 @@ class Main{
     d.add(a,b,c);                //(a+b+c)=10
     }
 }
+
+METHOD OVERLOADING :(DIFFERENT TYPES OF PARAMETERS)
+
+import java.util.*;
+class Main{
+    void display(char c,double e){
+        System.out.println(c+" "+e);
+    }
+    void display(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        float b=sc.nextFloat();
+    char c=sc.next().charAt(0);
+    double e=sc.nextDouble();
+    Main d=new Main();
+    d.display(a,b);
+    d.display(c,e);
+    }
+}
+
+METHOD OVERLOADING :(DIFFERENT ORDER OF PARAMETERS)
+
+import java.util.*;
+class Main {
+	void display(char c,int a) {
+		System.out.println(c+" "+a);
+	}
+	void display(int a,char c) {
+		System.out.println(a+" "+c);
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		char c=sc.next().charAt(0);
+		Main d=new Main();
+		d.display(a,c);
+		d.display(c,a);
+	}
+}
