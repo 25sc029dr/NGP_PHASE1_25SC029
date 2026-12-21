@@ -45,10 +45,22 @@ class Main{
         l.add(12);
         l.add(23);
         l.add(45);
-        System.out.println(l);              // 12,23,45
-        l.add(2,34);
-        System.out.println(l);              //12 23 34 45
-        System.out.println(l.get(2));       //34
-        
+        System.out.println(l);                  // 12,23,45,56,67
+        l.add(2,34);                            // inserts to an list
+        System.out.println(l);                  //12 23 34 45 56 67
+        System.out.println(l.get(2));           //34
+        l.set(4,50);
+        System.out.println(l)                    // 12 23 34 45 50 67
+        l.remove(5);
+        System.out.println(l);                   //12 23 34 45 50 (67 removed )
+        System.out.println(l);
+        l.remove(Integer.valueOf(23));           //12 34 45 50
+        System.out.println(l.size());            // 4
+        System.out.println(l.contains(12));      // true ( contains ==> check whether the element is present or not )
+        l.clear();                               //  (clear ==> clears all the values of an list)
+        System.out.println(l);                   // [] (empty )       
+        System.out.println(l.isEmpty());         // true  ( isEmpty ==> checks whether the list is empty or not )
+        System.out.println(l.indexOf(12));       //12 23 34 12 34   ==> 0
+        System.out.println(l.lastIndexOf(12));   //12 23 34 12 34   ==> 3
     }
 }
