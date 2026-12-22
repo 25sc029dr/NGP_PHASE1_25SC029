@@ -1,4 +1,4 @@
-BASIC OPERATIONS ON HASHSET:
+==> BASIC OPERATIONS ON HASHSET:
 
 1. add()
 Adds an element to the HashSet. Duplicate elements are not allowed.
@@ -91,7 +91,7 @@ hs.add(30);
 Iterator<Integer> it = hs.iterator();
 
 
-BASIC PROGRAM USING HASHSET , LINKEDHASHSET , TREESET:
+==> BASIC PROGRAM USING HASHSET , LINKEDHASHSET , TREESET:
 
 import java.util.*;
 class Main{
@@ -194,7 +194,7 @@ retainsAll->prints onle the common elements in both the hashset: [5 2, 85]
 printing the elementss using iterator: 52 85
 
 
-BUILT IN METHODS OF LINKEDHASHSET :
+==> BUILT IN METHODS OF LINKEDHASHSET :
 
 Common Inbuilt Methods in LinkedHashSet
 1. add()
@@ -289,7 +289,7 @@ lhs.add(30);
 Iterator<Integer> it = lhs.iterator();
 
 
-PROGRAMS FOR LINKEDHASHSET :
+==> PROGRAMS FOR LINKEDHASHSET :
 
 import java.util.*;
 class Main{
@@ -336,7 +336,7 @@ class Main{
     }
 }
 
-//OUTPUT :
+==> OUTPUT :
 
 prints the elements : [10, 2, 50, 45]
 Ater removing 45: [10, 2, 50]
