@@ -350,6 +350,277 @@ retainsAll->prints onle the common elements in both the hashset: [52, 85]
 printing the elementss using iterator: 52 85
 
 
+==> ARRAY IS SORTED USING TREESET :
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        TreeSet<Integer> h=new TreeSet();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+        h.add(sc.nextInt());
+        }
+        System.out.print("array is sorted using tree set: "+h);
+    }
+}
+
+// 5
+62 54 89 12 78
+array is sorted using tree set: [12, 54, 62, 78, 89]
+
+==> IN BUILT METHODS OF TREESET :
+1. add()
+Adds an element to the TreeSet. Duplicate elements are not allowed. Elements are stored in ascending order by default.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+
+2. remove()
+Removes the specified element from the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the TreeSet. Returns true or false.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.contains(20);
+
+4. size()
+Returns the total number of elements present in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.size();
+
+5. isEmpty()
+Checks whether the TreeSet is empty. Returns true if empty; otherwise, false.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.isEmpty();
+
+6. clear()
+Removes all elements from the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.clear();
+
+7. addAll()
+Adds all elements from another collection into the TreeSet. Duplicate elements are ignored.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.addAll(ts2);
+
+8. removeAll()
+Removes all elements from the first TreeSet that are present in the second TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.removeAll(ts2);
+
+9. retainAll()
+Keeps only the common elements between two TreeSets and removes the remaining elements.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.retainAll(ts2);
+
+10. iterator()
+Returns an Iterator object to traverse the elements in the TreeSet one by one in ascending order.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+
+Iterator<Integer> it = ts.iterator();
+11. first()
+Returns the first (smallest) element in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+ts.first();
+12. last()
+Returns the last (largest) element in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+ts.last();
+13. higher()
+Returns the smallest element strictly greater than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.higher(20);
+14. lower()
+Returns the largest element strictly smaller than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.lower(20);
+15. ceiling()
+Returns the smallest element greater than or equal to the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.ceiling(15);
+16. floor()
+Returns the largest element smaller than or equal to the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.floor(25);
+17. pollFirst()
+Removes and returns the first (smallest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollFirst();
+18. pollLast()
+Removes and returns the last (largest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollLast();
+19. descendingSet()
+Returns a reverse-order view of the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.descendingSet();
+20. subSet()
+Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.add(40);
+ts.subSet(10, 30);
+
+==> BASIC PROG FRO TREESET :
+
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		TreeSet<Integer> h=new TreeSet();
+		h.add(10);
+		h.add(2);
+		h.add(50);
+		h.add(45);
+		h.add(50);
+		System.out.println("prints the elements : "+h);
+		h.remove(45);
+		System.out.println("Ater removing 45: "+h);
+		System.out.println("Contains->checks whether the element is present or not , 45: " +h.contains(45));
+		System.out.println("no of elements present : "+h.size());
+		System.out.println("checks whether the set is empty or not: "+h.isEmpty());
+		h.clear();
+		System.out.println("After clearing the elements: "+h);
+		TreeSet<Integer> h1=new TreeSet();
+		h1.add(52);
+		h1.add(15);
+		h1.add(85);
+		h1.add(9);
+		h1.add(5);
+		h.addAll(h1);
+		System.out.println("After copying the elements of a hashset into another hashset: "+h);
+		TreeSet<Integer> h2=new TreeSet();
+		h2.add(5);
+		h2.add(30);
+		h.removeAll(h2);
+		System.out.println("After removing the elements in a another hashset: "+h);
+		TreeSet<Integer> h3=new TreeSet();
+		h2.add(85);
+		h2.add(52);
+		h.retainAll(h2);
+		System.out.println("retainsAll->prints onle the common elements in both the hashset: "+h);
+		Iterator<Integer> it=h.iterator();
+		System.out.print("printing the elementss using iterator: ");
+		while(it.hasNext()) {
+
+			System.out.println(it.next()+" ");
+		}
+		System.out.println("Smallest element of set (h1=5,9,15,52,85) : "+h1.first());
+		System.out.println("Largest element of set (h1=5,9,15,52,855,9,15,52,85) : "+h1.last());
+		System.out.println("immediate greater element than 15 of set (h1=5,9,15,52,85) : "+h1.higher(15));
+		System.out.println("immediate lower element than 15 of set (h1=5,9,15,52,85) : "+h1.lower(15));
+		System.out.println("immediate greater/equal element than 15 of set (h1=5,9,15,52,85) : "+h1.ceiling(15));
+		System.out.println("immediate greater/equal element than 15 of set (h1=5,9,15,52,85) : "+h1.floor(15));
+		System.out.println("removes and returns the first element of set (h1=5,9,15,52,85) : "+h1.pollFirst());
+		System.out.println("removes and returns the last element of set (h1=5,9,15,52,85) : "+h1.pollLast());
+		System.out.println("After removing first and last elements of h1( 5,9,15,52,85) = 5,85 : "+h1);
+		System.out.println("Returns a reverse-order view of the TreeSet (h1=9,15,52) : "+h1.descendingSet());
+		System.out.println("Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default. of set (h1=9,15,52) : "+h1.subSet(9,15));
+	}
+}
+
+
+==> OUTPUT :
+
+prints the elements: [2, 10, 45, 50]
+Ater removing 45: [2, 10, 50]
+Contains->checks whether the element is present or not 45: false
+no of elements present : 3
+checks whether the set is empty or not: false
+After clearing the elements: []
+After copying the elements of a hashset into another hashset: [5, 9, 15, 52, 85]
+After removing the elements in a another hashset: [9, 15, 52, 85]
+retainsAll->prints onle the common elements in both the hashset: [52, 85]
+printing the elementss using iterator: 52 85
+Smallest element of set (h * 1 = 5, 9, 15, 52, 85) : 5
+Largest element of set (h1=5,9,15,52,855,9,15,52,85) : 85
+immediate greater element than 15 of set (h1=5,9,15,52,85): 52
+immediate lower element than 15 of set ( (h * 1 = 5, 9, 15, 52, 85) : 9
+immediate greater/equal element than 15 of set (h * 1 = 5, 9, 15, 52, 85) : 15
+immediate greater/equal element than 15 of set (h * 1 = 5, 9, 15, 52, 85) : 15
+removes and returns the first element of set ( h * 1 = 5, 9, 15, 52, 85 ) : 5
+removes and returns the last element of set ( h * 1 = 5, 9, 15, 52, 85 ):85
+After removing first and last elements of h1 (5,9,15,52,85) = 5,85 : [9, 15, 52]
+Returns a reverse-order view of the TreeSet (h * 1 = 9, 15, 52) : [52, 15, 9]
+Returns a view of elements within the specified range. The starting value is included a
+nd the ending value is excluded by default. of set (h * 1 = 9, 15, 52) : [9]
+
+
+
+
+
+
 
 
 
