@@ -1,1 +1,74 @@
+TAIL RECURSION :
+
+public class Main
+{
+   static void display(int n){
+        if(n>0){
+            System.out.print(n+" ");
+            display(n-1);
+        }
+    }
+	public static void main(String[] args) {
+		int n=5;
+		display(n);
+	}
+}
+
+
+HEAD RECURSION :
+
+public class Main
+{
+   static void display(int n){
+        if(n>0){
+            display(n-1);
+            System.out.print(n+" "); 
+        }
+    }
+	public static void main(String[] args) {
+		int n=5;
+		display(n);
+	}
+}
+
+
+FACTORIAL OF A NUMBER:
+
+public class Main
+{
+	static int fact=0;
+	int sum=0;
+	static int display(int n) {
+		if(n==0 || n==1) {
+			return 1;
+		}
+		return n*display(n-1);
+	}
+	public static void main(String[] args) {
+		int n=5;
+		
+		int ans =display(n);
+		System.out.print(ans);
+
+	}
+}
+
+public class Main
+{
+	static int fact=0;
+	int sum=0;
+	static int display(int n) {
+		if(n==0 || n==1) {
+			return 1;
+		}
+		return n*display(n-1);
+	}
+	public static void main(String[] args) {
+		int n=5;
+		
+		int ans =display(n);
+		System.out.print(ans);
+
+	}
+}
 
