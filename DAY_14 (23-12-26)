@@ -53,6 +53,9 @@ public class Main
 	}
 }
 
+FACTORIAL :
+
+
 public class Main
 {
 	static int fact=0;
