@@ -53,3 +53,159 @@ class Main {
 		m.display();
 	}
 }
+
+DOUBLY INSERTION AT POSITION 
+
+import java.util.*;
+class Node {
+	int data;
+	Node next,prev;
+	Node(int d) {
+		this.data=d;
+		this.next=null;
+	}
+}
+class Main {
+	Node head=null,tail=null;
+	
+	void insert(int d) {
+	    Node n=new Node(d);
+		if(head==null) {
+			head=n;
+			tail=n;
+		}
+		tail.next=n;
+		n.prev=tail;
+		tail=n;
+	}
+	void iap(int b,int p){
+	    Node n=new Node(b);
+	    if(p==1){
+	        n.next=head;
+	        head.prev=n;
+	        head=n;
+	        tail=n;
+	        return;
+	    }
+	    Node tail=head;
+	    for(int i=1;i<p-1;i++){
+	
+	        tail=tail.next;
+	    }
+	    if(tail==null){
+	        System.out.print("INVALID POSITION ");
+	        return;
+	    }
+	    n.next=tail.next;
+	    n.prev=tail;
+	    tail.next.prev=n;
+	    tail.next=n;
+	   // n.prev=tail.next;
+	   // n.next=tail.next;
+	   // tail.next=n;
+	   // tail.next.prev=n;
+	    if(n.next==null)
+	    tail=n;
+	}
+	void display(){
+	    if(head==null){
+	        System.out.println("list is empty");
+	        return;
+	    }
+	    tail=head;
+	    while(tail!=null){
+	        System.out.print(tail.data+" ");
+	        tail=tail.next;
+	    }
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Main m=new Main();
+		int d=sc.nextInt();
+		while(d!=-1){
+		    m.insert(d);
+		    d=sc.nextInt();
+		    
+		}
+		m.display();
+		int b=sc.nextInt();
+		int p=sc.nextInt();
+		m.iap(b,p);
+		m.display();
+		
+	}
+}
+
+SINGLY AT POS 
+
+import java.util.*;
+class Node {
+	int data;
+	Node next;
+	Node(int d) {
+		this.data=d;
+		this.next=null;
+	}
+}
+class Main {
+	Node head=null,tail=null;
+	
+	void insert(int d) {
+	    Node n=new Node(d);
+		if(head==null) {
+			head=n;
+			tail=n;
+		}
+		tail.next=n;
+		tail=n;
+	}
+	void iap(int b,int p){
+	    Node n=new Node(b);
+	    if(p==1){
+	        n.next=head;
+	        head=n;
+	        tail=n;
+	        return;
+	    }
+	    Node tail=head;
+	    for(int i=1;i<p-1;i++){
+	
+	        tail=tail.next;
+	    }
+	    if(tail==null){
+	        System.out.print("INVALID POSITION ");
+	        return;
+	    }
+	    n.next=tail.next;
+	    tail.next=n;
+	    if(n.next==null)
+	    tail=n;
+	}
+	void display(){
+	    if(head==null){
+	        System.out.println("list is empty");
+	        return;
+	    }
+	    tail=head;
+	    while(tail!=null){
+	        System.out.print(tail.data+" ");
+	        tail=tail.next;
+	    }
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Main m=new Main();
+		int d=sc.nextInt();
+		while(d!=-1){
+		    m.insert(d);
+		    d=sc.nextInt();
+		    
+		}
+		m.display();
+		int b=sc.nextInt();
+		int p=sc.nextInt();
+		m.iap(b,p);
+		m.display();
+		
+	}
+}
