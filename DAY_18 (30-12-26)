@@ -1,1 +1,90 @@
+STACK PROGRAM :
 
+import java.util.*;
+class Stack {
+	int n;
+	int a[];
+	int top;
+	Stack(int n) {
+		this.n=n;
+		a=new int[n];
+		this.top=-1;
+	}
+	void push(int e) {
+		if(top==n-1) {
+			System.out.print("Stack overflow ");
+			return;
+		}
+		a[++top]=e;
+		System.out.print(a[top]+" ");
+
+	}
+	void pop() {
+		if(top==-1) {
+			System.out.print("underflow ");
+			return;
+		}
+		System.out.print("top element "+ a[top]+" ");
+		top--;
+
+
+	}
+	void peek() {
+		if(top==-1) {
+			System.out.print("underflow ");
+			return;
+		}
+		System.out.print("top element "+ a[top]+" ");
+
+	}
+	void display() {
+		while(top!=-1) {
+			System.out.println(a[top]);
+			top--;
+		}
+
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.print("enter size of an array :");
+		int n=sc.nextInt();
+		Stack s=new Stack(n);
+		
+		
+		while(true) {
+		    System.out.println("1. PUSH");
+		System.out.println("2. POP");
+		System.out.println("3. PEEK");
+		System.out.println("4. DISPLAY");
+		System.out.println("5. Exit");
+		    System.out.println(" ");
+		    System.out.print("Eneter choice : ");
+			int d=sc.nextInt();
+
+			switch(d) {
+			    
+			case 1:
+				System.out.print("enter element to be pushed :");
+				int e=sc.nextInt();
+				s.push(e);
+				break;
+			case 2:
+				s.pop();
+				break;
+			case 3:
+				s.peek();
+				break;
+			case 4:
+				s.display();
+				break;
+			case 5:
+				return;
+			default:
+				System.out.print("INVALID CHOICE ");
+
+			}
+		}
+	}
+} 
