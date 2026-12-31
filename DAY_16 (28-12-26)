@@ -281,3 +281,137 @@ public class Main
 		m.oddoreven();
 	}
 }
+
+REVERSE A STRING USING STACK :
+
+import java.util.*;
+class Stack{
+    int n;
+    char a[];
+    int top;
+    Stack(int n){
+        this.n=n;
+        this.top=-1;
+        a=new char[n];
+    }
+    void push(char ch){
+        if(top==n-1){
+            System.out.println("NO CHAR ");
+            return;
+        }
+        a[++top]=ch;
+        
+    }
+    void pop(){
+        if(top==-1){
+            System.out.println("ERROR");
+            return;
+        }
+        System.out.print(a[top--]);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int n=s.length();
+        Stack c=new Stack(n);
+        for(int i=0;i<n;i++){
+            c.push(s.charAt(i));
+        }
+        while(c.top!=-1){
+            c.pop();
+        }
+    }
+}
+
+USING STRING METHODS:
+
+import java.util.*;
+class Stack{
+    int n;
+    char a[];
+    int top;
+    Stack(int n){
+        this.n=n;
+        this.top=-1;
+        a=new char[n];
+    }
+    void push(char ch){
+        if(top==n-1){
+            System.out.println("NO CHAR ");
+            return;
+        }
+        a[++top]=ch;
+        
+    }
+    void pop(){
+        if(top==-1){
+            System.out.println("ERROR");
+            return;
+        }
+        String d=String.valueOf(a[top--]);
+        System.out.print(Integer.parseInt(d));
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int n=s.length();
+        Stack c=new Stack(n);
+        for(int i=0;i<n;i++){
+            c.push(s.charAt(i));
+        }
+        while(c.top!=-1){
+            c.pop();
+        }  
+    }
+}
+
+REVERSE A INTEGER :
+
+import java.util.*;
+class Stack{
+    int n;
+    int a[];
+    int top;
+    Stack(int n){
+        this.n=n;
+        this.top=-1;
+        a=new int[n];
+    }
+    void push(int f){
+        if(top==n-1){
+            System.out.println("NO CHAR ");
+            return;
+        }
+        a[++top]=f;
+    }
+    void pop(){
+        if(top==-1){
+            System.out.println("ERROR");
+            return;
+        }
+        for(int t=0;t<=top;t++){
+            System.out.print(a[t]);
+        }
+        top=-1;
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int d=sc.nextInt();
+        Stack c=new Stack(n);
+        while(d>0){
+            int f=d%10;
+            c.push(f);
+            d=d/10;
+        }
+        while(c.top!=-1){
+            c.pop();
+        }
+    }
+}
