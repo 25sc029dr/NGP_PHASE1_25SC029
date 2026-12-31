@@ -1,1 +1,77 @@
+QUEUE USING LINKED LIST:
+
+import java.util.*;class Node {
+	int data;
+	Node next;
+	Node(int d) {
+		this.data=d;
+		this.next=null;
+	}
+}
+class Queue {
+    Node rear,front;
+    Queue(){
+        this.front=null;
+        this.rear=null;
+    }
+    void enqueue(int d){
+        Node n=new Node(d);
+        if(front==null){
+            front = n;
+            rear=n;
+        }
+        rear.next=n;
+        rear=n;
+    }
+    void dequeue(){
+        if(front==null){
+            System.out.println("Queue is empty");
+            return;
+        }
+        System.out.println("popped: "+front.data);
+        front=front.next;
+    }
+    void display(){
+        Node temp=front;
+        if(front==null){
+            System.out.println("Queue is empty");
+            return;
+        }
+        while(temp!=null){
+            System.out.println(temp.data+" ");
+            temp=temp.next;
+        }
+        
+    }
+
+}
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Queue q=new Queue();
+		while(true) {
+			System.out.println("1.enqueue");
+			System.out.println("2.dequeue");
+            System.out.println("3.display");
+            System.out.println("4.exit");
+			int n=sc.nextInt();
+			switch(n) {
+			case 1:
+			    int d=sc.nextInt();
+			    q.enqueue(d);
+			    break;
+			case 2:
+			    q.dequeue();
+			    break;
+			case 3:
+			    q.display();
+			    break;
+			case 4:
+			    return;
+			default:
+			    System.out.println("INVALID CHOICE ");
+			}
+		}
+	}
+}
 
